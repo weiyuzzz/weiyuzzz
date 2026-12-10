@@ -10,7 +10,7 @@
 
 ## 关于我
 
-Hi, I'm **weiyuzzz**.
+Hi, I'm **Zepher**.
 
 关注 C/C++、AI 应用、跨平台软件与自动化工具。
 
@@ -48,8 +48,6 @@ Hi, I'm **weiyuzzz**.
 <p align="center">
   <img src="github-metrics.svg" alt="Primary languages of five featured public repositories" width="620">
 </p>
-
-统计基于上方五个公开项目的主要语言；不是全部代码量或贡献次数。
 
 ### 链接
 
