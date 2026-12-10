@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-labelledby="title">
+<title id="title">weiyuzzz — Building useful software</title>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#182945"/><stop offset=".68" stop-color="#526b8d"/><stop offset="1" stop-color="#d39c95"/></linearGradient><linearGradient id="glass" x2="0" y2="1"><stop stop-color="#20354c"/><stop offset="1" stop-color="#0d1726"/></linearGradient></defs>
+<rect width="1200" height="330" fill="url(#sky)"/>
+<circle cx="946" cy="78" r="38" fill="#ffe4bd" opacity=".92"/>
+<g fill="#f9d7ca" opacity=".22"><path d="M690 103q42-23 100-12t101-4q-14 24-81 23t-120-7"/><path d="M914 145q52-18 130-11t132-7q-8 19-92 19t-170-1"/></g>
+<g fill="#324760" opacity=".85"><path d="M0 233l93-71 67 42 86-87 100 92 65-45 94 65 93-57 93 64 124-72 106 70 105-50 174 56v90H0z"/></g>
+<g fill="#22344a"><path d="M0 260h51v-35h22v-12h30v47h28v-55h39v55h35v-24h48v24h40v-42h52v42h48v-18h43v18h90v-62h52v62h41v-29h55v29h55v-45h35v-14h32v59h48v-37h57v37h31v-52h24v-16h24v68h49v-33h43v33h72v70H0z"/></g>
+<g fill="#f7ce9d" opacity=".55"><rect x="145" y="218" width="6" height="9"/><rect x="320" y="229" width="6" height="9"/><rect x="535" y="210" width="7" height="9"/><rect x="742" y="229" width="6" height="8"/><rect x="944" y="224" width="6" height="8"/><rect x="1005" y="209" width="6" height="8"/><rect x="1093" y="237" width="6" height="8"/></g>
+<path d="M0 280h1200v50H0z" fill="#101c2a"/><path d="M0 277h1200v4H0z" fill="#7b8792" opacity=".5"/>
+<g transform="translate(832 204)"><rect x="0" y="0" width="123" height="76" rx="5" fill="#111c2b" stroke="#889bad" stroke-width="2"/><rect x="7" y="7" width="109" height="60" rx="2" fill="url(#glass)"/><g fill="#8ec5cf" opacity=".75"><rect x="17" y="17" width="36" height="3" rx="1"/><rect x="24" y="27" width="63" height="3" rx="1"/><rect x="24" y="37" width="48" height="3" rx="1"/><rect x="17" y="47" width="24" height="3" rx="1"/></g><path d="M-11 77h145l-8 5H-3z" fill="#7890a5"/></g>
+<g transform="translate(980 248)"><path d="M0 0h24v22a5 5 0 0 1-5 5H5a5 5 0 0 1-5-5z" fill="#b6c9c6"/><path d="M24 4h5a6 6 0 0 1 0 12h-5" stroke="#b6c9c6" stroke-width="3" fill="none"/><path d="M8-5q-5-5 2-11m8 11q-5-6 1-11" stroke="#f2e7db" opacity=".5" fill="none"/></g>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#f4f7fb"><text x="72" y="112" font-weight="600" font-size="44" letter-spacing="1">weiyuzzz</text><text x="74" y="147" font-size="18" fill="#d8e4ef">Building useful software for everyday life.</text></g>
+</svg>
